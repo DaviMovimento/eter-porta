@@ -131,7 +131,7 @@ const CSS = `
 
 let dlg = null, tipoPopup = 'anual';
 const TEXTOS = {
-  anual: { rot: 'Plano anual · 12x R$97,04', tit: 'Fale com a nossa equipe no WhatsApp', dek: 'Deixe seus dados e a conversa abre com a mensagem pronta.', bt: 'Continuar para o WhatsApp' },
+  anual: { rot: 'Clube Editorial ETER · 12x R$97,04', tit: 'Fale com a nossa equipe no WhatsApp', dek: 'Deixe seus dados e a conversa abre com a mensagem pronta.', bt: 'Continuar para o WhatsApp' },
 };
 
 function montarPopup() {
@@ -242,7 +242,7 @@ function abrirPopup(tipo) {
 function mensagemAnual(lead) {
   const primeiro = lead ? String(lead.nome).trim().split(/\s+/)[0] : '';
   return 'Olá, tudo bem? ' + (primeiro ? `Aqui é ${primeiro}. ` : '')
-    + 'Gostaria de conhecer a assinatura anual da ETER.';
+    + 'Gostaria de conhecer o Clube Editorial ETER.';
 }
 
 const linkAnual = lead =>

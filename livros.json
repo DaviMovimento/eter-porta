@@ -73,6 +73,16 @@
     "lacan-o-seminario-livro-3",
     "homero-odisseia",
     "hermann-no-reino-do-desejado"
+   ],
+   "015": [
+    "isaacson-leonardo-da-vinci",
+    "burke-o-polimata",
+    "kopenawa-a-queda-do-ceu"
+   ],
+   "016": [
+    "ong-oralidade-e-cultura-escrita",
+    "wolf-o-cerebro-no-mundo",
+    "montaigne-os-ensaios"
    ]
   },
   "_vitrine": "os três livros que aparecem no cartão da edição no índice da bibliografia; escolha editorial, o resto fica na página completa"
@@ -203,6 +213,11 @@
      "n": "014",
      "nota": "a \"ninguendade\" dos primeiros brasileiros, o cunhadismo e os \"criatórios de gente mestiça\"",
      "pagina": 54
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
     }
    ],
    "isbn13": "9788571644519",
@@ -516,6 +531,11 @@
      "n": "002",
      "nota": "com Píndaro, 2ª Pítica, para a origem de \"torna-te quem tu és\"",
      "pagina": 42
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
     }
    ],
    "isbn13": "9788535930481",
@@ -1124,6 +1144,11 @@
      "n": "004",
      "nota": "o desejo mimético e triangular",
      "pagina": 54
+    },
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
     }
    ],
    "isbn13": "9788588062764",
@@ -2055,6 +2080,11 @@
      "n": "006",
      "nota": "infraestrutura, superestrutura e a engrenagem do capitalismo industrial",
      "pagina": 54
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
     }
    ],
    "isbn13": "9786557172292",
@@ -2240,6 +2270,11 @@
      "n": "014",
      "nota": "",
      "pagina": 56
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
     }
    ],
    "isbn13": "9788572838818",
@@ -2268,6 +2303,11 @@
      "n": "008",
      "nota": "",
      "pagina": 37
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
     }
    ],
    "isbn13": "9788594318619",
@@ -3795,6 +3835,11 @@
      "n": "010",
      "nota": "",
      "pagina": 38
+    },
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
     }
    ],
    "isbn13": "9788581862439",
@@ -4470,6 +4515,11 @@
      "n": "014",
      "nota": "a nostalgia e o cancelamento do futuro",
      "pagina": 56
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
     }
    ],
    "isbn13": "9786587233680",
@@ -4491,6 +4541,11 @@
      "n": "012",
      "nota": "a origem de \"o lento cancelamento do futuro\"",
      "pagina": 39
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
     }
    ],
    "isbn13": "9788571260214",
@@ -6271,6 +6326,11 @@
      "n": "014",
      "nota": "",
      "pagina": 56
+    },
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
     }
    ],
    "isbn13": "9788567394824",
@@ -6573,6 +6633,1396 @@
    "amazon": "https://www.amazon.com.br/dp/6559211363",
    "fonte_capa": "amazon",
    "edicao_pt": "confirmada"
+  },
+  {
+   "id": "hesiodo-os-trabalhos-e-os",
+   "autor": "Hesíodo",
+   "titulo": "Os trabalhos e os dias",
+   "titulo_original": "",
+   "editora": "Iluminuras",
+   "ano": "1991",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788573215984",
+   "isbn10": "8573215984",
+   "capa": "https://m.media-amazon.com/images/P/8573215984.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8573215984",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "homero-iliada",
+   "autor": "Homero",
+   "titulo": "Ilíada",
+   "titulo_original": "",
+   "editora": "Penguin-Companhia",
+   "ano": "2013",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788563560568",
+   "isbn10": "8563560565",
+   "capa": "https://m.media-amazon.com/images/P/8563560565.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8563560565",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "platao-apologia-de-socrates",
+   "autor": "Platão",
+   "titulo": "Apologia de Sócrates",
+   "titulo_original": "",
+   "editora": "Edipro",
+   "ano": "2015",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788552100669",
+   "isbn10": "8552100665",
+   "capa": "https://m.media-amazon.com/images/P/8552100665.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8552100665",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "platao-teeteto",
+   "autor": "Platão",
+   "titulo": "Teeteto",
+   "titulo_original": "",
+   "editora": "Loyola/Editora PUC-Rio",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9786555040401",
+   "isbn10": "6555040408",
+   "capa": "https://m.media-amazon.com/images/P/6555040408.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6555040408",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "plutarco-vidas-paralelas",
+   "autor": "Plutarco",
+   "titulo": "Vidas paralelas: Alexandre e César",
+   "titulo_original": "",
+   "editora": "Nova Fronteira",
+   "ano": "2016",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788525414625",
+   "isbn10": "852541462X",
+   "capa": "https://m.media-amazon.com/images/P/852541462X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/852541462X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "agostinho-confissoes",
+   "autor": "Santo Agostinho",
+   "titulo": "Confissões",
+   "titulo_original": "",
+   "editora": "Penguin-Companhia",
+   "ano": "2017",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788582850473",
+   "isbn10": "8582850476",
+   "capa": "https://m.media-amazon.com/images/P/8582850476.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8582850476",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "alberti-da-pintura",
+   "autor": "Leon Battista Alberti",
+   "titulo": "Da pintura",
+   "titulo_original": "",
+   "editora": "Editora da Unicamp",
+   "ano": "2014",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788526810839",
+   "isbn10": "8526810839",
+   "capa": "https://m.media-amazon.com/images/P/8526810839.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8526810839",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "mirandola-discurso-sobre-a-dignidade",
+   "autor": "Giovanni Pico della Mirandola",
+   "titulo": "Discurso sobre a dignidade do homem",
+   "titulo_original": "",
+   "editora": "Edições 70",
+   "ano": "2011",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9786558705437",
+   "isbn10": "6558705435",
+   "capa": "https://m.media-amazon.com/images/P/6558705435.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6558705435",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "vinci-the-notebooks-of-leonardo",
+   "autor": "Leonardo da Vinci",
+   "titulo": "The Notebooks of Leonardo da Vinci",
+   "titulo_original": "",
+   "editora": "org. Jean Paul Richter",
+   "ano": "1883",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "",
+   "isbn10": "",
+   "capa": "https://m.media-amazon.com/images/P/B08KBGP41P.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/B08KBGP41P",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente",
+   "asin": "B08KBGP41P"
+  },
+  {
+   "id": "descartes-discurso-do-metodo",
+   "autor": "René Descartes",
+   "titulo": "Discurso do método",
+   "titulo_original": "",
+   "editora": "Martins Fontes",
+   "ano": "2009",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9786556602080",
+   "isbn10": "6556602086",
+   "capa": "https://m.media-amazon.com/images/P/6556602086.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6556602086",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "locke-segundo-tratado-sobre-o",
+   "autor": "John Locke",
+   "titulo": "Segundo tratado sobre o governo civil",
+   "titulo_original": "",
+   "editora": "Vozes",
+   "ano": "1994",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788532661340",
+   "isbn10": "8532661343",
+   "capa": "https://m.media-amazon.com/images/P/8532661343.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8532661343",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "smith-a-riqueza-das-nacoes",
+   "autor": "Adam Smith",
+   "titulo": "A riqueza das nações",
+   "titulo_original": "",
+   "editora": "Nova Cultural",
+   "ano": "1996",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788595071858",
+   "isbn10": "8595071853",
+   "capa": "https://m.media-amazon.com/images/P/8595071853.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8595071853",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "burke-reflexoes-sobre-a-revolucao",
+   "autor": "Edmund Burke",
+   "titulo": "Reflexões sobre a Revolução em França",
+   "titulo_original": "",
+   "editora": "Editora UnB",
+   "ano": "1982",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788595070073",
+   "isbn10": "8595070075",
+   "capa": "https://m.media-amazon.com/images/P/8595070075.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8595070075",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "burckhardt-a-cultura-do-renascimento",
+   "autor": "Jacob Burckhardt",
+   "titulo": "A cultura do Renascimento na Itália",
+   "titulo_original": "",
+   "editora": "Companhia das Letras",
+   "ano": "2009",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788535913613",
+   "isbn10": "8535913610",
+   "capa": "https://m.media-amazon.com/images/P/8535913610.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535913610",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "sertillanges-a-vida-intelectual",
+   "autor": "Antonin-Dalmace Sertillanges",
+   "titulo": "A vida intelectual",
+   "titulo_original": "",
+   "editora": "Kírion",
+   "ano": "2019",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788594090195",
+   "isbn10": "8594090196",
+   "capa": "https://m.media-amazon.com/images/P/8594090196.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8594090196",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "andrade-ensaio-sobre-a-musica",
+   "autor": "Mário de Andrade",
+   "titulo": "Ensaio sobre a música brasileira",
+   "titulo_original": "",
+   "editora": "J. Chiarato & Cia.",
+   "ano": "1928",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 43
+    }
+   ],
+   "isbn13": "9788531417757",
+   "isbn10": "8531417759",
+   "capa": "https://m.media-amazon.com/images/P/8531417759.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8531417759",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "adler-como-ler-livros",
+   "autor": "Mortimer J. Adler e Charles Van Doren",
+   "titulo": "Como ler livros",
+   "titulo_original": "",
+   "editora": "É Realizações",
+   "ano": "2010",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788594090782",
+   "isbn10": "8594090781",
+   "capa": "https://m.media-amazon.com/images/P/8594090781.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8594090781",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "lewis-cristianismo-puro-e-simples",
+   "autor": "C. S. Lewis",
+   "titulo": "Cristianismo puro e simples",
+   "titulo_original": "",
+   "editora": "WMF Martins Fontes",
+   "ano": "2009",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788578601775",
+   "isbn10": "8578601777",
+   "capa": "https://m.media-amazon.com/images/P/8578601777.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8578601777",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "koestler-the-act-of-creation",
+   "autor": "Arthur Koestler",
+   "titulo": "The Act of Creation",
+   "titulo_original": "",
+   "editora": "Hutchinson",
+   "ano": "1964",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9781939438980",
+   "isbn10": "1939438985",
+   "capa": "https://m.media-amazon.com/images/P/1939438985.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/1939438985",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "sartre-em-defesa-dos-intelectuais",
+   "autor": "Jean-Paul Sartre",
+   "titulo": "Em defesa dos intelectuais",
+   "titulo_original": "",
+   "editora": "Ática",
+   "ano": "1994",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788508046225",
+   "isbn10": "8508046227",
+   "capa": "",
+   "amazon": "https://www.amazon.com.br/dp/8508046227",
+   "fonte_capa": "",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "bowles-schooling-in-capitalist-america",
+   "autor": "Samuel Bowles e Herbert Gintis",
+   "titulo": "Schooling in Capitalist America",
+   "titulo_original": "",
+   "editora": "Basic Books",
+   "ano": "1976",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9781608461318",
+   "isbn10": "1608461319",
+   "capa": "https://m.media-amazon.com/images/P/1608461319.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/1608461319",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "ribeiro-maira",
+   "autor": "Darcy Ribeiro",
+   "titulo": "Maíra",
+   "titulo_original": "",
+   "editora": "Civilização Brasileira",
+   "ano": "1976",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788526019355",
+   "isbn10": "852601935X",
+   "capa": "https://m.media-amazon.com/images/P/852601935X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/852601935X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "lyotard-a-condicao-pos-moderna",
+   "autor": "Jean-François Lyotard",
+   "titulo": "A condição pós-moderna",
+   "titulo_original": "",
+   "editora": "José Olympio",
+   "ano": "2004",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9786558470229",
+   "isbn10": "6558470225",
+   "capa": "https://m.media-amazon.com/images/P/6558470225.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6558470225",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "debray-teachers-writers-celebrities",
+   "autor": "Régis Debray",
+   "titulo": "Teachers, Writers, Celebrities",
+   "titulo_original": "",
+   "editora": "New Left Books",
+   "ano": "1981",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780860917366",
+   "isbn10": "0860917363",
+   "capa": "",
+   "amazon": "https://www.amazon.com.br/dp/0860917363",
+   "fonte_capa": "",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "gould-a-falsa-medida-do",
+   "autor": "Stephen Jay Gould",
+   "titulo": "A falsa medida do homem",
+   "titulo_original": "",
+   "editora": "Martins Fontes",
+   "ano": "2014",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788578277635",
+   "isbn10": "8578277635",
+   "capa": "https://m.media-amazon.com/images/P/8578277635.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8578277635",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "rosenstock huessy-a-origem-da-linguagem",
+   "autor": "Eugen Rosenstock-Huessy",
+   "titulo": "A origem da linguagem",
+   "titulo_original": "",
+   "editora": "Kírion",
+   "ano": "2021",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9786587404288",
+   "isbn10": "6587404286",
+   "capa": "https://m.media-amazon.com/images/P/6587404286.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6587404286",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "gardner-estruturas-da-mente",
+   "autor": "Howard Gardner",
+   "titulo": "Estruturas da mente",
+   "titulo_original": "",
+   "editora": "Artes Médicas",
+   "ano": "1994",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788573073461",
+   "isbn10": "8573073462",
+   "capa": "https://m.media-amazon.com/images/P/8573073462.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8573073462",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "burke-the-italian-renaissance",
+   "autor": "Peter Burke",
+   "titulo": "The Italian Renaissance",
+   "titulo_original": "",
+   "editora": "Polity Press",
+   "ano": "1986",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780691162409",
+   "isbn10": "0691162409",
+   "capa": "https://m.media-amazon.com/images/P/0691162409.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0691162409",
+   "fonte_capa": "amazon",
+   "edicao_pt": "nao-confirmada"
+  },
+  {
+   "id": "jamison-touched-with-fire",
+   "autor": "Kay Redfield Jamison",
+   "titulo": "Touched with Fire",
+   "titulo_original": "",
+   "editora": "Free Press",
+   "ano": "1993",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780684831831",
+   "isbn10": "068483183X",
+   "capa": "https://m.media-amazon.com/images/P/068483183X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/068483183X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "said-representacoes-do-intelectual",
+   "autor": "Edward W. Said",
+   "titulo": "Representações do intelectual",
+   "titulo_original": "",
+   "editora": "Companhia das Letras",
+   "ano": "2005",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788535906127",
+   "isbn10": "8535906126",
+   "capa": "https://m.media-amazon.com/images/P/8535906126.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535906126",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "winock-o-seculo-dos-intelectuais",
+   "autor": "Michel Winock",
+   "titulo": "O século dos intelectuais",
+   "titulo_original": "",
+   "editora": "Bertrand Brasil",
+   "ano": "2000",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788528607963",
+   "isbn10": "8528607968",
+   "capa": "https://m.media-amazon.com/images/P/8528607968.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8528607968",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "org-jose-bonifacio-de-andrada",
+   "autor": "Miriam Dolhnikoff (org.)",
+   "titulo": "José Bonifácio de Andrada e Silva: Projetos para o Brasil",
+   "titulo_original": "",
+   "editora": "Companhia das Letras/Publifolha",
+   "ano": "1998",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788571647442",
+   "isbn10": "8571647445",
+   "capa": "https://m.media-amazon.com/images/P/8571647445.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8571647445",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "root bernstein-sparks-of-genius",
+   "autor": "Robert Root-Bernstein e Michèle Root-Bernstein",
+   "titulo": "Sparks of Genius",
+   "titulo_original": "",
+   "editora": "Houghton Mifflin",
+   "ano": "1999",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780618127450",
+   "isbn10": "0618127453",
+   "capa": "https://m.media-amazon.com/images/P/0618127453.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0618127453",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "grafton-leon-battista-alberti",
+   "autor": "Anthony Grafton",
+   "titulo": "Leon Battista Alberti: Master Builder of the Italian Renaissance",
+   "titulo_original": "",
+   "editora": "Hill and Wang",
+   "ano": "2000",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780674008687",
+   "isbn10": "0674008685",
+   "capa": "https://m.media-amazon.com/images/P/0674008685.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0674008685",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "maeda-the-laws-of-simplicity",
+   "autor": "John Maeda",
+   "titulo": "The Laws of Simplicity",
+   "titulo_original": "",
+   "editora": "MIT Press",
+   "ano": "2006",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788599560099",
+   "isbn10": "8599560093",
+   "capa": "https://m.media-amazon.com/images/P/8599560093.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8599560093",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "hofstadter-surfaces-and-essences",
+   "autor": "Douglas Hofstadter e Emmanuel Sander",
+   "titulo": "Surfaces and Essences",
+   "titulo_original": "",
+   "editora": "Basic Books",
+   "ano": "2013",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9780465018475",
+   "isbn10": "0465018475",
+   "capa": "https://m.media-amazon.com/images/P/0465018475.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0465018475",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "kopenawa-a-queda-do-ceu",
+   "autor": "Davi Kopenawa e Bruce Albert",
+   "titulo": "A queda do céu",
+   "titulo_original": "",
+   "editora": "Companhia das Letras",
+   "ano": "2015",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 44
+    }
+   ],
+   "isbn13": "9788535926200",
+   "isbn10": "8535926208",
+   "capa": "https://m.media-amazon.com/images/P/8535926208.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535926208",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "rothenberg-flight-from-wonder",
+   "autor": "Albert Rothenberg",
+   "titulo": "Flight from Wonder",
+   "titulo_original": "",
+   "editora": "Oxford University Press",
+   "ano": "2015",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "",
+   "isbn10": "",
+   "capa": "https://m.media-amazon.com/images/P/B00OY53S10.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/B00OY53S10",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente",
+   "asin": "B00OY53S10"
+  },
+  {
+   "id": "isaacson-leonardo-da-vinci",
+   "autor": "Walter Isaacson",
+   "titulo": "Leonardo da Vinci",
+   "titulo_original": "",
+   "editora": "Intrínseca",
+   "ano": "2017",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9788551002575",
+   "isbn10": "8551002570",
+   "capa": "https://m.media-amazon.com/images/P/8551002570.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8551002570",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "ahmed-the-polymath",
+   "autor": "Waqas Ahmed",
+   "titulo": "The Polymath",
+   "titulo_original": "",
+   "editora": "Wiley",
+   "ano": "2019",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9788541404136",
+   "isbn10": "8541404137",
+   "capa": "https://m.media-amazon.com/images/P/8541404137.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8541404137",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "ribeiro-o-oraculo-da-noite",
+   "autor": "Sidarta Ribeiro",
+   "titulo": "O oráculo da noite",
+   "titulo_original": "",
+   "editora": "Companhia das Letras",
+   "ano": "2019",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9788535932171",
+   "isbn10": "8535932178",
+   "capa": "https://m.media-amazon.com/images/P/8535932178.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535932178",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "epstein-por-que-os-generalistas",
+   "autor": "David Epstein",
+   "titulo": "Por que os generalistas vencem em um mundo de especialistas",
+   "titulo_original": "",
+   "editora": "Globo Livros",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9786580634347",
+   "isbn10": "6580634340",
+   "capa": "https://m.media-amazon.com/images/P/6580634340.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6580634340",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "burke-o-polimata",
+   "autor": "Peter Burke",
+   "titulo": "O polímata",
+   "titulo_original": "",
+   "editora": "Editora Unesp",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9786557110058",
+   "isbn10": "6557110055",
+   "capa": "https://m.media-amazon.com/images/P/6557110055.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6557110055",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "krenak-a-vida-nao-e",
+   "autor": "Ailton Krenak",
+   "titulo": "A vida não é útil",
+   "titulo_original": "",
+   "editora": "Companhia das Letras",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9788535933697",
+   "isbn10": "8535933697",
+   "capa": "https://m.media-amazon.com/images/P/8535933697.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535933697",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "nicolelis-o-verdadeiro-criador-de",
+   "autor": "Miguel Nicolelis",
+   "titulo": "O verdadeiro criador de tudo",
+   "titulo_original": "",
+   "editora": "Crítica",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9786555350289",
+   "isbn10": "6555350288",
+   "capa": "https://m.media-amazon.com/images/P/6555350288.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6555350288",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "marques-bertha-lutz",
+   "autor": "Teresa Cristina de Novaes Marques",
+   "titulo": "Bertha Lutz",
+   "titulo_original": "",
+   "editora": "Edições Câmara",
+   "ano": "2020",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 45
+    }
+   ],
+   "isbn13": "9788540205598",
+   "isbn10": "8540205599",
+   "capa": "",
+   "amazon": "https://www.amazon.com.br/dp/8540205599",
+   "fonte_capa": "",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "vogt-the-voyage-of-the",
+   "autor": "A. E. van Vogt",
+   "titulo": "The Voyage of the Space Beagle",
+   "titulo_original": "",
+   "editora": "Simon & Schuster",
+   "ano": "1950",
+   "edicoes": [
+    {
+     "n": "015",
+     "nota": "",
+     "pagina": 47
+    }
+   ],
+   "isbn13": "9780765320773",
+   "isbn10": "0765320770",
+   "capa": "https://m.media-amazon.com/images/P/0765320770.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0765320770",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "sagrada-almeida-revista-e-atualizada",
+   "autor": "Bíblia Sagrada",
+   "titulo": "Almeida Revista e Atualizada",
+   "titulo_original": "",
+   "editora": "Sociedade Bíblica do Brasil",
+   "ano": "1993",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "",
+   "isbn10": "",
+   "capa": "https://m.media-amazon.com/images/P/B071J2P3S2.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/B071J2P3S2",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada",
+   "asin": "B071J2P3S2"
+  },
+  {
+   "id": "montaigne-os-ensaios",
+   "autor": "Michel de Montaigne",
+   "titulo": "Os ensaios",
+   "titulo_original": "",
+   "editora": "Penguin-Companhia",
+   "ano": "1580",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788563560063",
+   "isbn10": "8563560069",
+   "capa": "https://m.media-amazon.com/images/P/8563560069.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8563560069",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "bacon-ensaios",
+   "autor": "Francis Bacon",
+   "titulo": "Ensaios",
+   "titulo_original": "",
+   "editora": "Edipro",
+   "ano": "1625",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788572838986",
+   "isbn10": "8572838988",
+   "capa": "https://m.media-amazon.com/images/P/8572838988.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8572838988",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "assis-historias-sem-data",
+   "autor": "Machado de Assis",
+   "titulo": "Histórias sem data",
+   "titulo_original": "",
+   "editora": "Garnier",
+   "ano": "1884",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788546903917",
+   "isbn10": "8546903913",
+   "capa": "https://m.media-amazon.com/images/P/8546903913.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8546903913",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "schwartz-breakthrough-advertising",
+   "autor": "Eugene M. Schwartz",
+   "titulo": "Breakthrough Advertising",
+   "titulo_original": "",
+   "editora": "Prentice-Hall",
+   "ano": "1966",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9780998503509",
+   "isbn10": "0998503509",
+   "capa": "https://m.media-amazon.com/images/I/51YFUtJMp2L._SL500_.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0998503509",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "neto-a-educacao-pela-pedra",
+   "autor": "João Cabral de Melo Neto",
+   "titulo": "A educação pela pedra",
+   "titulo_original": "",
+   "editora": "Editora do Autor",
+   "ano": "1966",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "",
+   "isbn10": "",
+   "capa": "https://m.media-amazon.com/images/P/B089KNDMTP.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/B089KNDMTP",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada",
+   "asin": "B089KNDMTP"
+  },
+  {
+   "id": "garcia-comunicacao-em-prosa-moderna",
+   "autor": "Othon M. Garcia",
+   "titulo": "Comunicação em prosa moderna",
+   "titulo_original": "",
+   "editora": "Editora FGV",
+   "ano": "1967",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788522508310",
+   "isbn10": "8522508313",
+   "capa": "https://m.media-amazon.com/images/P/8522508313.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8522508313",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "candido-a-educacao-pela-noite",
+   "autor": "Antonio Candido",
+   "titulo": "A educação pela noite e outros ensaios",
+   "titulo_original": "",
+   "editora": "Ática",
+   "ano": "1989",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9786556925264",
+   "isbn10": "6556925268",
+   "capa": "https://m.media-amazon.com/images/P/6556925268.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/6556925268",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "nin-the-diary-of-anais",
+   "autor": "Anaïs Nin",
+   "titulo": "The Diary of Anaïs Nin, vol. 5",
+   "titulo_original": "",
+   "editora": "Harcourt Brace Jovanovich",
+   "ano": "1974",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9780156260305",
+   "isbn10": "0156260301",
+   "capa": "https://m.media-amazon.com/images/P/0156260301.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0156260301",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "ong-oralidade-e-cultura-escrita",
+   "autor": "Walter J. Ong",
+   "titulo": "Oralidade e cultura escrita",
+   "titulo_original": "",
+   "editora": "Papirus",
+   "ano": "1998",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788530805197",
+   "isbn10": "8530805194",
+   "capa": "https://m.media-amazon.com/images/I/31wawU5FIiL._SL500_.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8530805194",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "lispector-a-descoberta-do-mundo",
+   "autor": "Clarice Lispector",
+   "titulo": "A descoberta do mundo",
+   "titulo_original": "",
+   "editora": "Nova Fronteira",
+   "ano": "1984",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9786555320299",
+   "isbn10": "655532029X",
+   "capa": "https://m.media-amazon.com/images/P/655532029X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/655532029X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "postman-amusing-ourselves-to-death",
+   "autor": "Neil Postman",
+   "titulo": "Amusing Ourselves to Death",
+   "titulo_original": "",
+   "editora": "Viking Penguin",
+   "ano": "1985",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9780143036531",
+   "isbn10": "014303653X",
+   "capa": "https://m.media-amazon.com/images/P/014303653X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/014303653X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "flusser-a-escrita",
+   "autor": "Vilém Flusser",
+   "titulo": "A escrita: há futuro para a escrita?",
+   "titulo_original": "",
+   "editora": "Annablume",
+   "ano": "2010",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788539100538",
+   "isbn10": "8539100533",
+   "capa": "https://m.media-amazon.com/images/P/8539100533.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8539100533",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "silveira-na-fogueira",
+   "autor": "Joel Silveira",
+   "titulo": "Na fogueira: memórias",
+   "titulo_original": "",
+   "editora": "",
+   "ano": "1998",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 64
+    }
+   ],
+   "isbn13": "9788585756765",
+   "isbn10": "8585756764",
+   "capa": "https://m.media-amazon.com/images/P/8585756764.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8585756764",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "wolf-proust-and-the-squid",
+   "autor": "Maryanne Wolf",
+   "titulo": "Proust and the Squid",
+   "titulo_original": "",
+   "editora": "Harper",
+   "ano": "2007",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 65
+    }
+   ],
+   "isbn13": "9780060933845",
+   "isbn10": "0060933844",
+   "capa": "https://m.media-amazon.com/images/P/0060933844.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/0060933844",
+   "fonte_capa": "amazon",
+   "edicao_pt": "nao-confirmada"
+  },
+  {
+   "id": "wolf-o-cerebro-no-mundo",
+   "autor": "Maryanne Wolf",
+   "titulo": "O cérebro no mundo digital",
+   "titulo_original": "",
+   "editora": "Contexto",
+   "ano": "2019",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 65
+    }
+   ],
+   "isbn13": "9788552001447",
+   "isbn10": "8552001446",
+   "capa": "https://m.media-amazon.com/images/P/8552001446.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8552001446",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "williams-stand-out-of-our",
+   "autor": "James Williams",
+   "titulo": "Stand Out of Our Light",
+   "titulo_original": "",
+   "editora": "Cambridge University Press",
+   "ano": "2018",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 65
+    }
+   ],
+   "isbn13": "9781108452991",
+   "isbn10": "110845299X",
+   "capa": "https://m.media-amazon.com/images/P/110845299X.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/110845299X",
+   "fonte_capa": "amazon",
+   "edicao_pt": "inexistente"
+  },
+  {
+   "id": "mark-attention-span",
+   "autor": "Gloria Mark",
+   "titulo": "Attention Span",
+   "titulo_original": "",
+   "editora": "Hanover Square Press",
+   "ano": "2023",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 65
+    }
+   ],
+   "isbn13": "9788550822082",
+   "isbn10": "8550822086",
+   "capa": "https://m.media-amazon.com/images/P/8550822086.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8550822086",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada"
+  },
+  {
+   "id": "hormozi-100m-leads",
+   "autor": "Alex Hormozi",
+   "titulo": "$100M Leads",
+   "titulo_original": "",
+   "editora": "Acquisition.com",
+   "ano": "2023",
+   "edicoes": [
+    {
+     "n": "016",
+     "nota": "",
+     "pagina": 65
+    }
+   ],
+   "isbn13": "9781737475774",
+   "isbn10": "1737475774",
+   "capa": "https://m.media-amazon.com/images/P/1737475774.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/1737475774",
+   "fonte_capa": "amazon",
+   "edicao_pt": "nao-confirmada"
   }
  ]
 }

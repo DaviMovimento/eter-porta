@@ -59,6 +59,84 @@
  },
  "edicoes": [
   {
+   "n": "016",
+   "apelido": "escrever",
+   "titulo": "Escrever é Preciso",
+   "subtitulo": "Em defesa da arte de pensar com as palavras, produzir suas melhores ideias e transformá-las em dinheiro.",
+   "nestaEdicao": "Você vai entender por que, justamente quando as máquinas passaram a produzir textos em escala, escrever com as próprias palavras se tornou ao mesmo tempo a habilidade mais necessária do nosso tempo e uma das mais lucrativas. Além disso, vai acessar o método em treze passos para transformar o seu repertório em textos bem escritos e desdobrá-los em dezenas de conteúdos que atraem leitores e clientes ávidos pelas suas melhores ideias.",
+   "paginas": 68,
+   "destaques": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "minutos": 69,
+   "capitulos": [
+    [
+     "A Palavra, a Memória e o Tempo",
+     5
+    ],
+    [
+     "A Sociedade Pós-Letrada Contra-Ataca (e o Retorno dos Escritores)",
+     10
+    ],
+    [
+     "Escrevo, Logo Penso",
+     19
+    ],
+    [
+     "Crie ou Será Criado",
+     25
+    ],
+    [
+     "Exercício Prático: A Arte de Transformar Palavras em Dinheiro",
+     38
+    ],
+    [
+     "Bibliografia",
+     64
+    ]
+   ]
+  },
+  {
+   "n": "015",
+   "apelido": "polimatas",
+   "titulo": "O Retorno dos Polímatas",
+   "subtitulo": "Como aprender qualquer coisa, conectar saberes distantes e tornar-se mais inteligente do que a inteligência artificial.",
+   "nestaEdicao": "Você vai entender por que aquilo que nos ensinaram a chamar de inteligência tornou-se uma ideia carcomida e obsoleta na era da inteligência artificial, e a crise cognitiva que fará do polímata moderno o indivíduo mais valorizado das próximas décadas. Além disso, você vai acessar as cinco características da mente de um polímata e as sete atividades essenciais para aprender qualquer coisa por conta própria, conectando saberes distantes e tornando-se mais inteligente do que qualquer máquina jamais poderá se tornar.",
+   "paginas": 48,
+   "destaques": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "minutos": 38,
+   "capitulos": [
+    [
+     "Another Node in the Graph",
+     5
+    ],
+    [
+     "Dr. Sabe Tudo?",
+     14
+    ],
+    [
+     "As Virtudes do Autodidata",
+     26
+    ],
+    [
+     "O Polímata Brasileiro na Fronteira dos Sonhos",
+     37
+    ],
+    [
+     "Bibliografia",
+     43
+    ]
+   ]
+  },
+  {
    "n": "014",
    "apelido": "patria",
    "titulo": "Pátria Mãe Solteira",
