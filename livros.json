@@ -83,6 +83,11 @@
     "ong-oralidade-e-cultura-escrita",
     "wolf-o-cerebro-no-mundo",
     "montaigne-os-ensaios"
+   ],
+   "017": [
+    "orwell-1984",
+    "zuboff-a-era-do-capitalismo",
+    "postman-amusing-ourselves-to-death"
    ]
   },
   "_vitrine": "os três livros que aparecem no cartão da edição no índice da bibliografia; escolha editorial, o resto fica na página completa"
@@ -248,6 +253,11 @@
      "n": "014",
      "nota": "o senhor e o vassalo dos canais de distribuição",
      "pagina": 57
+    },
+    {
+     "n": "017",
+     "nota": "as plataformas como donas da terra em que todos trabalham",
+     "pagina": 35
     }
    ],
    "isbn13": "9788542233193",
@@ -598,6 +608,11 @@
      "n": "002",
      "nota": "",
      "pagina": 42
+    },
+    {
+     "n": "017",
+     "nota": "o controle pela vigilância, pela força e pelo medo",
+     "pagina": 32
     }
    ],
    "isbn13": "9788535932522",
@@ -1080,6 +1095,11 @@
      "n": "004",
      "nota": "o achatamento algorítmico da cultura",
      "pagina": 54
+    },
+    {
+     "n": "017",
+     "nota": "a cultura nivelada pelo algoritmo",
+     "pagina": 35
     }
    ],
    "isbn13": "9786558103585",
@@ -1437,6 +1457,11 @@
      "n": "014",
      "nota": "a economia da atenção",
      "pagina": 56
+    },
+    {
+     "n": "017",
+     "nota": "a atenção capturada e revendida aos anunciantes",
+     "pagina": 33
     }
    ],
    "isbn13": "9780804170048",
@@ -1463,6 +1488,11 @@
      "n": "006",
      "nota": "os dados comportamentais como matéria-prima e a atenção como mercadoria",
      "pagina": 54
+    },
+    {
+     "n": "017",
+     "nota": "o comportamento humano extraído como dado",
+     "pagina": 35
     }
    ],
    "isbn13": "9786555601442",
@@ -2245,6 +2275,11 @@
      "n": "007",
      "nota": "o caráter revelado pela ação, a virtude construída pelo hábito e a mimese",
      "pagina": 56
+    },
+    {
+     "n": "017",
+     "nota": "a ação completa, com começo, meio e fim",
+     "pagina": 32
     }
    ],
    "isbn13": "9788572837590",
@@ -3249,6 +3284,11 @@
      "n": "008",
      "nota": "",
      "pagina": 37
+    },
+    {
+     "n": "017",
+     "nota": "",
+     "pagina": 35
     }
    ],
    "isbn13": "9786586551716",
@@ -5148,6 +5188,11 @@
      "n": "013",
      "nota": "",
      "pagina": 64
+    },
+    {
+     "n": "017",
+     "nota": "o peso do imprevisível no futuro",
+     "pagina": 33
     }
    ],
    "isbn13": "9788547001261",
@@ -6352,6 +6397,11 @@
      "n": "014",
      "nota": "a indústria cultural",
      "pagina": 56
+    },
+    {
+     "n": "017",
+     "nota": "a indústria cultural",
+     "pagina": 32
     }
    ],
    "isbn13": "9788571104143",
@@ -6793,6 +6843,11 @@
      "n": "015",
      "nota": "",
      "pagina": 43
+    },
+    {
+     "n": "017",
+     "nota": "o ser humano como autor de si mesmo",
+     "pagina": 32
     }
    ],
    "isbn13": "9786558705437",
@@ -7256,6 +7311,11 @@
      "n": "015",
      "nota": "",
      "pagina": 44
+    },
+    {
+     "n": "017",
+     "nota": "a figura do intelectual público",
+     "pagina": 33
     }
    ],
    "isbn13": "9788535906127",
@@ -7868,6 +7928,11 @@
      "n": "016",
      "nota": "",
      "pagina": 64
+    },
+    {
+     "n": "017",
+     "nota": "o prefácio que contrapõe o medo de Orwell ao de Huxley",
+     "pagina": 33
     }
    ],
    "isbn13": "9780143036531",
@@ -7952,6 +8017,11 @@
      "n": "016",
      "nota": "",
      "pagina": 65
+    },
+    {
+     "n": "017",
+     "nota": "a leitura profunda",
+     "pagina": 35
     }
    ],
    "isbn13": "9788552001447",

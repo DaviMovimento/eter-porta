@@ -59,6 +59,43 @@
  },
  "edicoes": [
   {
+   "n": "017",
+   "apelido": "internet",
+   "titulo": "Vida Longa à Internet Morta",
+   "subtitulo": "Por que a ascensão da slopocracia é a oportunidade perfeita para construirmos um mundo digital mais humano.",
+   "nestaEdicao": "Você vai entender por que, justamente quando as máquinas passaram a escrever, ler e escolher no lugar das pessoas, o anúncio da morte da internet se tornou a oportunidade histórica de construirmos um mundo digital mais humano. Além disso, vai descobrir a raiz única de onde nasce a slopocracia, atravessar duas crônicas ácidas sobre o que a rede virou e o que ela ainda pode ser e acessar a equação de uma nova internet, feita para devolver valor a quem cria e a quem lê.",
+   "paginas": 39,
+   "destaques": [
+    12,
+    9,
+    10,
+    11
+   ],
+   "minutos": 31,
+   "capitulos": [
+    [
+     "O Nada Admirável Feed Novo",
+     5
+    ],
+    [
+     "Crônica de uma Morte Mal Anunciada",
+     14
+    ],
+    [
+     "O Renascimento da Internet",
+     18
+    ],
+    [
+     "Depois do Dilúvio",
+     28
+    ],
+    [
+     "Bibliografia",
+     32
+    ]
+   ]
+  },
+  {
    "n": "016",
    "apelido": "escrever",
    "titulo": "Escrever é Preciso",
