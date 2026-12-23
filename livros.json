@@ -8266,10 +8266,10 @@
   {
    "id": "bloch-o-principio-esperanca-vol",
    "autor": "Ernst Bloch",
-   "titulo": "O princípio esperança, vol. 1",
+   "titulo": "El principio esperanza [1]",
    "titulo_original": "Das Prinzip Hoffnung",
    "editora": "Trotta, edição em espanhol",
-   "ano": "",
+   "ano": "2007",
    "edicoes": [
     {
      "n": "017",
@@ -8282,7 +8282,9 @@
    "capa": "https://m.media-amazon.com/images/P/8481646962.01.LZZZZZZZ.jpg",
    "amazon": "https://www.amazon.com.br/dp/8481646962",
    "fonte_capa": "amazon",
-   "edicao_pt": "esgotada"
+   "edicao_pt": "esgotada",
+   "titulo_citado": "O princípio esperança",
+   "fonte_pt": "https://www.trotta.es/libros/el-principio-esperanza-1/9788481646962/"
   },
   {
    "id": "anders-die-antiquiertheit-des-menschen",
@@ -8479,7 +8481,7 @@
    "titulo": "Os tempos hipermodernos",
    "titulo_original": "Les temps hypermodernes",
    "editora": "Edições 70, edição portuguesa",
-   "ano": "",
+   "ano": "2011",
    "edicoes": [
     {
      "n": "017",
@@ -8492,7 +8494,8 @@
    "capa": "https://m.media-amazon.com/images/P/972441633X.01.LZZZZZZZ.jpg",
    "amazon": "https://www.amazon.com.br/dp/972441633X",
    "fonte_capa": "amazon",
-   "edicao_pt": "confirmada"
+   "edicao_pt": "confirmada",
+   "fonte_pt": "https://www.wook.pt/livro/os-tempos-hipermodernos-gilles-lipovetsky/10398345"
   },
   {
    "id": "rosa-aceleracao",
