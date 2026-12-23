@@ -8323,7 +8323,7 @@
    "isbn10": "857164747X",
    "capa": "https://davimovimento.github.io/eter-porta/livros/capas/kantorowicz-os-dois-corpos-do.jpg",
    "amazon": "https://www.amazon.com.br/dp/857164747X",
-   "fonte_capa": "amazon",
+   "fonte_capa": "livraria",
    "edicao_pt": "confirmada"
   },
   {
@@ -8405,9 +8405,9 @@
    ],
    "isbn13": "9788521613336",
    "isbn10": "8521613334",
-   "capa": "https://m.media-amazon.com/images/P/8521613334.01.LZZZZZZZ.jpg",
+   "capa": "https://davimovimento.github.io/eter-porta/livros/capas/geertz-a-interpretacao-das-culturas.jpg",
    "amazon": "https://www.amazon.com.br/dp/8521613334",
-   "fonte_capa": "amazon",
+   "fonte_capa": "livraria",
    "edicao_pt": "confirmada"
   },
   {
