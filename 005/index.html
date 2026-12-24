@@ -296,6 +296,8 @@ h1 s{text-decoration-thickness:.06em;opacity:.75}
 <script defer src="../premium/calor.js?h=3458e1db"></script>
 <meta property="og:type" content="website"><meta property="og:site_name" content="ETER"><meta property="og:title" content="Venda como um Brasileiro · ETER"><meta property="og:description" content="Cafezinho, aperto de mão e a antropologia comercial do Brasil."><meta property="og:url" content="https://eterbrasil.com/revista/005/"><meta property="og:image" content="https://eterbrasil.com/revista/005/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <style id="sem-oferta">.barra nav a.assine,.barra-ler .assine,.barra-ler .cta-txt,#destaque,.destaque,.cheia-assine,.av-faixa,#fim .oferta,#fim-conversa,#fim .av-linha,#pu-conversa,#pop-usou .dek,#pop-usou .av-linha{display:none!important}@media (min-width:761px) and (orientation:landscape),(min-width:1101px){.palco:has(>.acoes){grid-template-areas:"livro texto" "setas ." "botao botao" "nota nota"}.palco>.acoes{display:contents}.palco>.acoes>.setas{grid-area:setas;justify-self:center}.palco>.acoes>.pbt{grid-area:botao;justify-self:center;margin-top:clamp(22px,3.5vh,40px)}.palco>.acoes>.nota{grid-area:nota;justify-self:center}}.cards,.livros{display:flex!important;flex-wrap:wrap;justify-content:center}.cards>li{width:calc((100% - 2*clamp(18px,2vw,28px))/3)}.livros>li{width:calc((100% - 3*clamp(18px,2vw,28px))/4)}@media (max-width:1100px){.cards>li{width:calc((100% - clamp(18px,2vw,28px))/2)}.livros>li{width:calc((100% - 2*clamp(18px,2vw,28px))/3)}}@media (max-width:760px){.cards>li{width:100%}.livros>li{width:calc((100% - 12px)/2)}}</style>
+<link rel="stylesheet" href="../n/pd/fluido.css?h=7be99dc2">
+<script defer src="../n/pd/fluido.js?h=eb0fdc9d"></script>
 </head>
 <body>
 <header class="barra" id="barra">
@@ -495,7 +497,7 @@ const desce=()=>{const b=document.getElementById('ler');b.style.removeProperty('
   const sobra=innerHeight-document.querySelector('.nota').getBoundingClientRect().bottom-scrollY-18;
   if(sobra>0)b.style.marginTop=(parseFloat(getComputedStyle(b).marginTop)+Math.min(34,Math.round(sobra/2)))+'px'};
 const pf=new St.PageFlip(el,{width:400,height:566,size:'stretch',minWidth:90,maxWidth:900,minHeight:127,maxHeight:1270,
-  showCover:true,usePortrait:false,maxShadowOpacity:.45,flippingTime:950,mobileScrollSupport:true,drawShadow:true,autoSize:true});
+  showCover:true,usePortrait:false,maxShadowOpacity:.45,flippingTime:matchMedia('(prefers-reduced-motion: reduce)').matches?1:950,mobileScrollSupport:true,drawShadow:true,autoSize:true});
 pf.loadFromHTML(el.querySelectorAll('.pagina'));
 cabe();setTimeout(()=>{cabe();desce()},250);addEventListener('load',()=>{cabe();desce()});
 /* com só a capa à vista, lado a lado, as setas, o botão e a nota ficam embaixo da capa; abertas as páginas, voltam ao centro */
@@ -511,7 +513,7 @@ pf.on('flip',naCapa);naCapa();
 let auto=true,t;
 const noCadeado=()=>pf.getCurrentPageIndex()+1>=LIVRE;
 const passo=()=>{if(!auto||noCadeado())return;pf.flipNext();t=setTimeout(passo,5000)};
-t=setTimeout(passo,15000);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)t=setTimeout(passo,15000);
 const mexeu=()=>{auto=false;clearTimeout(t)};
 document.getElementById('prox').onclick=()=>{mexeu();pf.flipNext()};
 document.getElementById('ant').onclick=()=>{mexeu();pf.flipPrev()};

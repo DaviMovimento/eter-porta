@@ -1,0 +1,101 @@
+/* ═══════════════════════════════════════════════════════════════
+   FLUIDO: a camada de interação das páginas no ar (biblioteca, bibliografias, edições e leitores).
+   Aplica os princípios da skill apple-design (.claude/skills/apple-design) sem mudar o desenho aprovado:
+   cores, fontes, textos e disposição continuam os de cada página. Entra por último no <head>.
+   Para desligar tudo, basta tirar das páginas as linhas de fluido.css e fluido.js.
+   ═══════════════════════════════════════════════════════════════ */
+:root{--mola:cubic-bezier(.2,.8,.2,1);--ouro-letra:#77632F} /* o ouro fundo da casa para letra miúda (estetica-v2.css) */
+
+/* ── 1 · RESPOSTA: o botão reage no toque, não na soltura ─────── */
+a,button,label{-webkit-tap-highlight-color:transparent}
+.pbt,.card,.livro a,.rel3 a,.barra nav a,.barra-ler .voltar,.ordem button,.setas button,.ferr button,.ferr .nav .seta,.cheia-ui button,.aviso button,.fecha,.pop .fecha,#fim .bt,.card .mini span{
+  transition:scale .35s var(--mola),transform .3s var(--mola),opacity .2s,background-color .2s,border-color .2s,color .2s,box-shadow .3s}
+.pbt:active,.barra nav a:active,.barra-ler .voltar:active,.ordem button:active,.aviso button:active,#fim .bt:active{scale:.97;transition-duration:.1s}
+.card:active,.livro a:active,.rel3 a:active{scale:.985;transition-duration:.1s}
+.setas button:active,.ferr button:active,.ferr .nav .seta:active,.cheia-ui button:active,.fecha:active,.pop .fecha:active{scale:.9;transition-duration:.1s}
+.pop button.pbt:disabled,.seta[disabled]{scale:none}
+.sumario a:active .t,#caps a:active .t{opacity:.6}
+/* no toque não existe "passar o mouse": o realce ficava preso depois do dedo sair */
+@media (hover:none){
+  .pbt:hover,.card:hover,.livro a:hover,.rel3 a:hover,.sumario a:hover .t{transform:none}
+  .pbt:hover:not(.linha),.card:hover .mini span{background:var(--ouro-si)}
+  .card:hover,.livro a:hover{border-color:rgba(25,8,8,.1)}
+  .setas button:hover,.ferr button:hover{border-color:rgba(255,251,243,.4);color:var(--bege)}
+}
+
+/* ── 2 · ALVO: área de toque maior que o desenho ──────────────── */
+.setas button,.ferr button,.ferr .nav .seta,.cheia-ui button,.aviso button{position:relative}
+.setas button::after,.ferr button::after,.cheia-ui button::after,.aviso button::after,.fecha::after{content:'';position:absolute;inset:-5px}
+.ferr .bts button::after{inset:-7px -5px}
+.aviso button::after{inset:-9px -6px}
+.fecha::after{inset:-8px -12px}
+
+/* ── 3 · FOCO: quem navega pelo teclado vê onde está ──────────── */
+a:focus-visible,button:focus-visible{outline:2px solid var(--ouro-claro,#D6BD84)!important;outline-offset:3px}
+.folha a:focus-visible,.folha button:focus-visible,.claro a:focus-visible,.pop a:focus-visible,.pop button:focus-visible,#fim a:focus-visible,#fim button:focus-visible{outline-color:var(--ouro-letra)!important}
+.pop .fone-pais:focus-within{outline:2px solid var(--ouro-letra);outline-offset:1px}
+
+/* ── 4 · MATÉRIA: a barra é um vidro escuro, a página passa por baixo ── */
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .barra.rolou{background:rgba(25,8,8,.9);-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%)}
+}
+
+/* ── 5 · JANELAS: nascem do botão que as abriu e voltam por ali ── */
+dialog{transform-origin:calc(50% + var(--ox,0px)) calc(50% + var(--oy,0px))}
+#fim{transform-origin:50% 50%}              /* abre sozinha, não vem de um botão */
+dialog:not([open]){pointer-events:none}     /* fechando, já não segura o toque */
+#caps{max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain} /* celular deitado: o sumário era cortado, sem rolar */
+@media (pointer:coarse){html:has(dialog[open]){overflow:hidden}}
+@media (prefers-reduced-motion:no-preference){
+  dialog[open]{transition:opacity .22s ease-out,transform .38s var(--mola)}
+  dialog[open]::backdrop{transition:opacity .25s ease-out}
+  @starting-style{dialog[open]{opacity:0;transform:scale(.92)}dialog[open]::backdrop{opacity:0}}
+  /* a saída só onde o navegador mantém a janela por cima até o fim; nos outros ela fecha na hora, como antes */
+  @supports (overlay:auto){
+    dialog:not([open]){opacity:0;transform:scale(.95);transition:opacity .16s ease-in,transform .16s ease-in,display .16s allow-discrete,overlay .16s allow-discrete}
+    dialog:not([open])::backdrop{opacity:0;transition:opacity .16s ease-in,display .16s allow-discrete,overlay .16s allow-discrete}
+  }
+  /* avisos do leitor: descem da barra e voltam para ela */
+  .aviso:not(.dica){transition:opacity .25s,translate .35s var(--mola),display .25s allow-discrete}
+  .aviso:not(.dica)[hidden]{opacity:0;translate:0 -10px}
+  @starting-style{.aviso:not([hidden]){opacity:0;translate:0 -10px}}
+}
+
+/* ── 6 · ESPERA: o conteúdo chega junto com a pessoa ──────────── */
+[data-a]{transform:translateY(24px);transition:opacity .5s ease-out,transform .7s var(--mola)}
+.cab .cn{transition:opacity .5s ease-out,transform .6s var(--mola)}
+.cab .ct::before{transition:transform .4s var(--mola) .08s}
+.cab .ct>span{transition:transform .6s var(--mola) .16s}
+.fora .col,.fora .fila{animation-play-state:paused}  /* fora da tela, o movimento para e poupa bateria (fluido.js) */
+@media (hover:hover){.estante:hover .fila{animation-play-state:paused}}  /* dá para ler o título do livro */
+@media (scripting:none){[data-a],.cab .cn,.cab .ct::before,.cab .ct>span{opacity:1;transform:none}}
+
+/* ── 7 · LETRA: aperta quando cresce, respira quando encolhe ──── */
+@media (min-width:761px){h1{letter-spacing:-.02em}.dob h2:not(.cab),.fecho h2{letter-spacing:-.016em}}
+.pop h3,#fim h3{letter-spacing:-.01em}
+.rod .leg,.rod small,.livro .meta,.estante figcaption small{letter-spacing:.01em}
+/* contraste mínimo de 4,5:1 na letra miúda */
+.rod .leg{opacity:.85}.rod small{opacity:.8}
+.livro .meta{color:rgba(25,8,8,.68)}
+.card .n,.livro .aut,.livro .compra span,.claro .rot,.pop .rot,#fim .rot,.tempo,.rel3 span,.claro .por a{color:var(--ouro-letra)}
+
+/* ── 8 · PREFERÊNCIAS DA PESSOA ───────────────────────────────── */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  [data-a],.cab .cn,.cab .ct::before,.cab .ct>span{transform:none;transition:opacity .2s}
+  .pbt:hover,.card:hover,.livro a:hover,.rel3 a:hover,.sumario a:hover .t{transform:none}
+  .estante{overflow-x:auto}.estante .fila{animation:none}   /* parada, a estante rola com o dedo */
+  #livro,.livro,.acoes,.palco .setas{transition:none!important}
+  .barra-ler .assine.brilha{animation:none}
+}
+@media (prefers-reduced-transparency:reduce){
+  .barra.rolou,.aviso,.av-faixa,.cheia-ui button,.cheia-cont{background:#190808;-webkit-backdrop-filter:none;backdrop-filter:none}
+  dialog::backdrop{background:rgba(10,4,4,.94)!important;-webkit-backdrop-filter:none;backdrop-filter:none!important}
+}
+@media (prefers-contrast:more){
+  .barra.rolou{background:#190808;border-bottom:1px solid var(--bege)}
+  .barra nav a,.sub,.nota,.card .s,.livro .meta,.intro,.rod .leg,.rod small,.por .papel,.pop .dek,.pop .ok,.pop .nota-pop{opacity:1}
+  .sub,.nota,.rod{color:var(--bege)}.card .s,.livro .meta{color:#190808}
+  .card,.livro a,.livro .sem,.ordem button,.pop input,.pop .fone-pais{border-color:#190808!important}
+  .veu{background:rgba(var(--fundo-rgb),.95)}
+}
