@@ -601,8 +601,8 @@
    "autor": "George Orwell",
    "titulo": "1984",
    "titulo_original": "",
-   "editora": "Secker & Warburg",
-   "ano": "1949",
+   "editora": "Companhia das Letras",
+   "ano": "2009",
    "edicoes": [
     {
      "n": "002",
@@ -615,11 +615,14 @@
      "pagina": 32
     }
    ],
-   "isbn13": "9788535932522",
-   "isbn10": "8535932526",
-   "capa": "https://m.media-amazon.com/images/P/8535932526.01.LZZZZZZZ.jpg",
-   "amazon": "https://www.amazon.com.br/dp/8535932526",
-   "fonte_capa": "amazon"
+   "isbn13": "9788535914849",
+   "isbn10": "8535914846",
+   "capa": "https://m.media-amazon.com/images/P/8535914846.01.LZZZZZZZ.jpg",
+   "amazon": "https://www.amazon.com.br/dp/8535914846",
+   "fonte_capa": "amazon",
+   "edicao_pt": "confirmada",
+   "titulo_citado": "1984 (Secker & Warburg, 1949)",
+   "fonte_pt": "https://www.companhiadasletras.com.br/livro/9788535914849/1984-traducao-de-alexandre-hubner-e-heloisa-jahn"
   },
   {
    "id": "romaniuk-building-distinctive-brand-assets",
